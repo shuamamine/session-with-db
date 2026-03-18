@@ -1,0 +1,7 @@
+.classpath
+.project
+.settings/
+.jsdtscope
+web.xml
+
+src/main/webapp/META-INF/MANIFEST.MF
